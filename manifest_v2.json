@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "com.selflabs.pace.flow213",
+    "restype": "quick_app",
+    "name": "PACE FLOW",
+    "description": "PACE FLOW 是一款专为小米手环 10 Pro 打造的离线专注计时应用。集番茄钟、科目分类、专注记录、今日概览和七日趋势于一体，让时间管理回归简单与直觉。\n\n抬腕，即刻专注。以自己的节奏，掌控每一分钟。",
+    "preview": [
+      "media/PACE_FLOW_04_Palette.webp",
+      "media/PACE_FLOW_03_Insights.webp",
+      "media/PACE_FLOW_01_Themes.webp",
+      "media/PACE_FLOW_02_Focus.webp"
+    ],
+    "icon": "media/01_Icon_512x512.webp",
+    "cover": "media/02_Cover_1200x800.png",
+    "author": [
+      {
+        "name": "bandbbs_3381396",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "2.1.3",
+      "file_name": "downloads/PACE_FLOW_10Pro_2.1.3_RC_Independent.rpk",
+      "versionCode": 8
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
